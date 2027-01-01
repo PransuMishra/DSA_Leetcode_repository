@@ -197,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0540-single-element-in-a-sorted-array) |
 | [0792-binary-search](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0792-binary-search) |
 | [1201-ugly-number-iii](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/1201-ugly-number-iii) |
@@ -1191,4 +1192,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PransuMishra/DSA_Leetcode_repository/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
